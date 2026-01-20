@@ -1,0 +1,112 @@
+@import url('https://fonts.googleapis.com/css2?family=VT323&display=swap');
+
+:root {
+  --neon-green: #39ff14;
+  --neon-blue: #00f3ff;
+  --neon-purple: #ff00ff;
+  --neon-yellow: #fff200;
+  --bg-black: #0d0208;
+  --pixel-border: 4px solid #fff;
+}
+
+.retro-container {
+  background-color: var(--bg-black);
+  color: white;
+  min-height: 100vh;
+  padding: 2rem;
+  font-family: 'VT323', monospace;
+  position: relative;
+  overflow: hidden;
+}
+
+.scanlines {
+  position: fixed;
+  top: 0; left: 0; width: 100%; height: 100%;
+  background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.25) 50%),
+              linear-gradient(90deg, rgba(255, 0, 0, 0.06), rgba(0, 255, 0, 0.02), rgba(0, 0, 255, 0.06));
+  background-size: 100% 4px, 3px 100%;
+  pointer-events: none;
+  z-index: 10;
+}
+
+.retro-header {
+  text-align: center;
+  margin-bottom: 3rem;
+  border-bottom: 4px double var(--neon-blue);
+  padding-bottom: 1rem;
+}
+
+.glitch {
+  font-size: 4rem;
+  color: var(--neon-blue);
+  text-shadow: 2px 2px var(--neon-purple);
+  letter-spacing: 5px;
+}
+
+.status-text {
+  color: var(--neon-green);
+  font-size: 1.5rem;
+}
+
+.retro-section {
+  margin-bottom: 4rem;
+}
+
+.pixel-border {
+  border: var(--pixel-border);
+  box-shadow: 8px 8px 0px var(--neon-blue);
+  background: rgba(0, 0, 0, 0.8);
+  padding: 1rem;
+}
+
+.table-title {
+  font-size: 2rem;
+  color: var(--neon-yellow);
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+}
+
+.retro-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 1.5rem;
+}
+
+.retro-table th {
+  border-bottom: 2px solid #fff;
+  padding: 1rem;
+  text-align: left;
+  color: var(--neon-purple);
+}
+
+.retro-table td {
+  padding: 1rem;
+  border-bottom: 1px solid #333;
+}
+
+.retro-table tbody tr:hover {
+  background: rgba(255, 255, 255, 0.1);
+  cursor: crosshair;
+}
+
+.neon-blue { color: var(--neon-blue); text-shadow: 0 0 5px var(--neon-blue); }
+.neon-green { color: var(--neon-green); text-shadow: 0 0 5px var(--neon-green); }
+.neon-purple { color: var(--neon-purple); text-shadow: 0 0 5px var(--neon-purple); }
+
+.pixel-badge {
+  background: var(--neon-blue);
+  color: black;
+  padding: 0 10px;
+  font-weight: bold;
+}
+
+.blink {
+  animation: blinker 1s linear infinite;
+}
+
+@keyframes blinker {
+  50% { opacity: 0; }
+}
+
+.text-right { text-align: right; }
+.desc-text { color: #aaa; font-style: italic; font-size: 1.2rem; }
